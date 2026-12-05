@@ -31,5 +31,5 @@ application:
 security:
   jwt:
     secret: ${JWT_SECRET:BM1pDpGIOvhSquYeMnX/HSaZujbNdF5Wa2Td5g9+sZacqroaVDKXJLfR+uVYiyYm}
-    access-ttl-seconds: ${JWT_ACCESS_TTL_SECONDS:9}
-    refresh-ttl-seconds: ${JWT_REFRESH_TTL_SECONDS:25}
+    access-ttl-seconds: ${JWT_ACCESS_TTL_SECONDS:900}
+    refresh-ttl-seconds: ${JWT_REFRESH_TTL_SECONDS:2592000}
