@@ -4,14 +4,13 @@ server:
     enabled: true
     key-store: classpath:tls/server.p12
     key-store-type: PKCS12
-    key-store-password: Bas24022Tls
-    key-alias: bas24022-server
-    key-password: Bas24022Tls
+    key-store-password: ${KSY_PASS}
+    key-alias: ${CA_ALIAS}
+    key-password: ${KY_PASS}
 
 spring:
   application:
     name: 1БАС24022
-
   datasource:
     url: ${DB_URL}
     username: ${DB_USER}
